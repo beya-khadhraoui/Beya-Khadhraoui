@@ -1,0 +1,17 @@
+dashboard/frontend/node_modules/
+dashboard/frontend/dist/
+dashboard/frontend/.vite/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.log
+etl_run.log
+models/
+*.pkl
+*.joblib
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
